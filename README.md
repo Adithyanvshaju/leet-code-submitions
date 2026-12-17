@@ -18,6 +18,7 @@
 | [0070-climbing-stairs](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0412-fizz-buzz/) | Easy |
+| [0509-fibonacci-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0509-fibonacci-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -91,8 +92,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0070-climbing-stairs/) | Easy |
+| [0509-fibonacci-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0070-climbing-stairs/) | Easy |
+| [0509-fibonacci-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0509-fibonacci-number/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
