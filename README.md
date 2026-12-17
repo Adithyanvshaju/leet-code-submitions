@@ -15,6 +15,7 @@
 | [0009-palindrome-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0412-fizz-buzz/) | Easy |
 ## Hash Table
@@ -86,4 +87,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Adithyanvshaju/leet-code-submitions/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
